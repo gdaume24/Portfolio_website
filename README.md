@@ -1,6 +1,6 @@
 # Portfolio — Geoffroy Daumer
 
-Mon portfolio : mes projets en ligne, du plus ancien au plus récent (machine learning → application full-stack → agent LLM).
+Mon portfolio : mes projets en ligne, du plus récent au plus ancien (agent LLM → application full-stack → machine learning).
 
 **En ligne : https://46-202-155-8.sslip.io**
 
