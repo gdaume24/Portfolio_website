@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geoffroy Daumer · IA, full-stack, IBM i</title>
+<link rel="icon" href="favicon.ico">
+<meta name="description" content="Portfolio de Geoffroy Daumer : développeur IA, full-stack et IBM i. Projets en ligne, du machine learning aux agents LLM.">
+<style>
+  :root { --bg:#0d0b14; --card:#16131f; --line:#2a2438; --text:#ece9f3; --muted:#a49db3; --accent:#a78bfa; --accent2:#60a5fa; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { padding:88px 0 56px; background: radial-gradient(ellipse at 20% 0%, rgba(167,139,250,.18), transparent 60%); }
+  .tag { color:var(--accent); font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; }
+  h1 { font-size:clamp(2rem,5vw,3rem); line-height:1.15; margin:12px 0 16px; }
+  .lead { color:var(--muted); font-size:1.15rem; max-width:640px; }
+  .links { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+  .btn { border:1px solid var(--line); padding:9px 16px; border-radius:10px; color:var(--text); font-weight:500; }
+  .btn:hover { border-color:var(--accent); text-decoration:none; }
+  .btn.primary { background:var(--accent); color:#140f22; border-color:var(--accent); }
+  h2 { font-size:1.5rem; margin:56px 0 8px; }
+  .sub { color:var(--muted); margin-bottom:28px; }
+  .timeline { border-left:2px solid var(--line); padding-left:28px; }
+  .project { position:relative; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; margin-bottom:24px; }
+  .project::before { content:""; position:absolute; left:-37px; top:30px; width:14px; height:14px; border-radius:50%; background:var(--bg); border:3px solid var(--accent); }
+  .project.flagship { border-color:rgba(167,139,250,.55); box-shadow:0 0 0 1px rgba(167,139,250,.15), 0 12px 40px rgba(167,139,250,.08); }
+  .meta { color:var(--muted); font-size:.9rem; }
+  .project h3 { font-size:1.25rem; margin:4px 0 10px; }
+  .badge { display:inline-block; font-size:.75rem; font-weight:600; color:#140f22; background:var(--accent); border-radius:6px; padding:1px 8px; margin-left:8px; vertical-align:middle; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:14px 0; }
+  .chip { font-size:.8rem; border:1px solid var(--line); border-radius:999px; padding:2px 10px; color:var(--muted); }
+  .proof { color:var(--muted); font-size:.95rem; }
+  .proof strong { color:var(--text); }
+  .actions { display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .cell { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
+  .cell h4 { margin-bottom:6px; }
+  .cell p { color:var(--muted); font-size:.92rem; }
+  footer { margin:72px 0 40px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="tag">Développeur IA · Full-stack · IBM i</div>
+    <h1>Geoffroy Daumer</h1>
+    <p class="lead">Je relie des mondes que peu de gens relient : la science du vivant, l'IA générative, le développement full-stack et l'IBM i qui fait tourner les systèmes des assureurs. Ici, des projets qui tournent vraiment, en ligne.</p>
+    <div class="links">
+      <a class="btn primary" href="https://assuragent.46-202-155-8.sslip.io">Essayer AssurAgent</a>
+      <a class="btn" href="https://www.linkedin.com/in/geoffroy94">LinkedIn</a>
+      <a class="btn" href="https://github.com/gdaume24">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Mes projets, du plus ancien au plus récent</h2>
+  <p class="sub">Trois étapes : le machine learning, le développement d'applications complètes, puis les agents LLM.</p>
+
+  <div class="timeline">
+    <article class="project">
+      <div class="meta">2024 · Projet de fin de formation Développeur IA (ISEN x Simplon)</div>
+      <h3>Santé mentale au travail : un modèle prédictif servi par une API</h3>
+      <p>À partir d'un questionnaire sur les conditions de travail, le modèle estime si la personne gagnerait à être accompagnée. Toute la chaîne : analyse des données, comparaison d'algorithmes, API qui sert le modèle, interface web.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">Docker</span></div>
+      <p class="proof"><strong>Ce que ça montre :</strong> un cycle ML complet, de l'exploration des données au modèle en production, sur un sujet sensible traité avec prudence.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://sante-mentale.46-202-155-8.sslip.io">Voir la démo</a>
+        <a class="btn" href="https://github.com/gdaume24/AI-powered-mental-health-assessment">Code</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="meta">2025 · Projet du titre Expert en développement logiciel, Bac+5 (OpenClassrooms)</div>
+      <h3>Dev Social Network : un réseau social pour développeurs</h3>
+      <p>Une application web complète : back-end Java qui expose une API REST, front Angular, base MySQL, comptes utilisateurs et fil d'articles.</p>
+      <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Angular</span><span class="chip">MySQL</span></div>
+      <p class="proof"><strong>Ce que ça montre :</strong> une architecture full-stack de bout en bout, comme on en construit en entreprise.</p>
+      <div class="actions">
+        <span class="btn" style="opacity:.6">Démo bientôt en ligne</span>
+        <a class="btn" href="https://github.com/gdaume24/Dev-Social-Network">Code</a>
+      </div>
+    </article>
+
+    <article class="project flagship">
+      <div class="meta">2026 · Projet personnel</div>
+      <h3>AssurAgent : assistant IA pour conseiller en assurance <span class="badge">Projet phare</span></h3>
+      <p>Il répond aux questions sur les contrats en citant ses sources (RAG), et quand il faut agir, par exemple vérifier une garantie ou calculer une franchise, il appelle des outils via une API. Testé et redéployé automatiquement à chaque modification.</p>
+      <div class="chips"><span class="chip">LLM</span><span class="chip">RAG hybride</span><span class="chip">Agent à outils</span><span class="chip">FastAPI</span><span class="chip">Angular</span><span class="chip">CI/CD</span><span class="chip">Docker</span></div>
+      <p class="proof"><strong>Ce que ça montre :</strong> le type d'IA générative qu'un assureur peut brancher sur son système d'information existant.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://assuragent.46-202-155-8.sslip.io">Voir la démo</a>
+        <a class="btn" href="https://github.com/gdaume24/assuragent">Code</a>
+      </div>
+    </article>
+  </div>
+
+  <h2>Ce que j'apporte</h2>
+  <p class="sub">Des expériences réelles derrière chaque compétence.</p>
+  <div class="grid">
+    <div class="cell"><h4>IA appliquée</h4><p>Ingénieur IA au CHU de Caen (2023-24) : extraction d'informations dans des comptes rendus cliniques, données de santé sensibles.</p></div>
+    <div class="cell"><h4>Full-stack</h4><p>Java / Spring, Angular, Python. Développeur full-stack et QA chez 2CConseil (2024-25).</p></div>
+    <div class="cell"><h4>IBM i / AS400</h4><p>3 mois de formation intensive (RPG, CL, DB2 for i), puis alternance chez Armonie depuis décembre 2026.</p></div>
+    <div class="cell"><h4>Rigueur scientifique</h4><p>Licence Sciences de la vie et de la santé, puis plusieurs années en laboratoire et sur le terrain.</p></div>
+  </div>
+</main>
+
+<footer class="wrap">
+  Geoffroy Daumer · En alternance chez Armonie, ouvert aux opportunités (IA, full-stack, IBM i) ·
+  <a href="https://www.linkedin.com/in/geoffroy94">LinkedIn</a> · <a href="https://github.com/gdaume24">GitHub</a><br>
+  Site statique servi par Caddy, déployé par GitHub Actions. <a href="https://github.com/gdaume24/infra">Voir l'infra</a>.
+</footer>
+</body>
+</html>
